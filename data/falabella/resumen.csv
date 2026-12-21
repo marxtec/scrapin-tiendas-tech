@@ -384,3 +384,8 @@ fecha_hora,categoria,productos,anterior,segundos,estado,detalle
 2026-12-20_1048,laptops,13027,12980,1119,ok,
 2026-12-20_1048,refrigeradoras,2909,2970,340,ok,
 2026-12-20_1048,lavadoras,2417,2422,281,ok,
+2026-12-21_1455,televisores,0,10269,1770,error,RuntimeError: 5 páginas seguidas fallaron en asc
+2026-12-21_1455,celulares,0,5983,1761,error,RuntimeError: 5 páginas seguidas fallaron en asc
+2026-12-21_1455,laptops,0,13027,1764,error,RuntimeError: 5 páginas seguidas fallaron en asc
+2026-12-21_1455,refrigeradoras,0,2909,1743,error,RuntimeError: 5 páginas seguidas fallaron en asc
+2026-12-21_1455,lavadoras,0,2417,1740,error,RuntimeError: 5 páginas seguidas fallaron en asc
