@@ -424,3 +424,8 @@ fecha_hora,categoria,productos,anterior,segundos,estado,detalle
 2026-12-28_1604,laptops,288,13174,20,alerta,cayó de 13174 a 288; trajo 288 de 13471 que reporta la tienda (2%)
 2026-12-28_1604,refrigeradoras,335,2868,24,alerta,cayó de 2868 a 335; trajo 335 de 2845 que reporta la tienda (12%)
 2026-12-28_1604,lavadoras,966,2474,76,alerta,cayó de 2474 a 966; trajo 966 de 2477 que reporta la tienda (39%)
+2026-12-29_1315,televisores,10334,429,1111,ok,
+2026-12-29_1315,celulares,5708,191,644,ok,
+2026-12-29_1315,laptops,13055,288,1083,ok,
+2026-12-29_1315,refrigeradoras,2784,335,337,ok,
+2026-12-29_1315,lavadoras,2448,966,283,ok,
